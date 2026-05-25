@@ -6,7 +6,7 @@ The goal is to show how **batch and near-real-time healthcare operational data**
 The project focuses on **scalability, reliability, and governance**, rather than medical diagnosis.
 
 ---
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3cfdacd0-506a-4817-beee-d4ed1ae101e4" />
+<img width="1516" height="684" alt="image" src="https://github.com/user-attachments/assets/d74b41f7-68d5-4fe9-ad4b-a0ea07f68340" />
 
 *End-to-end Lakehouse architecture for healthcare analytics and ML*
 
